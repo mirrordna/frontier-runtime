@@ -1,0 +1,7 @@
+{
+  "open_loops": [
+    "Wire runtime into live repo",
+    "Define real verifier commands",
+    "Connect MirrorGraph storage"
+  ]
+}

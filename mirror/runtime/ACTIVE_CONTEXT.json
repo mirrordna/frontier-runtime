@@ -1,0 +1,85 @@
+{
+  "task": {
+    "task_id": "bootstrap-frontier-runtime",
+    "title": "Install and validate the frontier runtime starter pack",
+    "mode": "PLAN",
+    "scope": [
+      "repo runtime",
+      "hooks",
+      "agents",
+      "boot compiler"
+    ],
+    "owner": "Paul",
+    "priority": "high",
+    "updated_at": "2026-03-17T00:00:00+05:30"
+  },
+  "mode": {
+    "mode": "PLAN",
+    "allowed_modes": [
+      "PLAN",
+      "EXECUTE",
+      "SHADOW",
+      "LOCKDOWN"
+    ],
+    "allowed_agents": [
+      "planner",
+      "verifier",
+      "archivist",
+      "shadow"
+    ],
+    "write_enabled": false,
+    "deploy_enabled": false,
+    "mode_descriptions": {
+      "PLAN": "Read-only planning. No file writes.",
+      "EXECUTE": "Full execution. Writes and deploys allowed per approval.",
+      "SHADOW": "Dry-run simulation. Full agent loop but no writes. Produces shadow report.",
+      "LOCKDOWN": "Emergency mode. Only read and logging. Preserve state snapshot."
+    }
+  },
+  "approvals": {
+    "approval_required_for": [
+      "deploy",
+      "networked writes",
+      "secret access",
+      "destructive file ops"
+    ],
+    "last_human_approval": null
+  },
+  "open_loops": {
+    "open_loops": [
+      "Wire runtime into live repo",
+      "Define real verifier commands",
+      "Connect MirrorGraph storage"
+    ]
+  },
+  "baton": {
+    "title": null,
+    "next_steps": [],
+    "open_loops": [],
+    "last_session": null,
+    "updated_at": null
+  },
+  "budget": {
+    "max_tool_calls_per_task": 50,
+    "max_file_edits_per_task": 20,
+    "max_failed_commands": 3,
+    "warn_at_tool_calls": 35,
+    "session_counters": {
+      "tool_calls": 0,
+      "file_edits": 0,
+      "failed_commands": 0
+    },
+    "notes": "Budget gate prevents runaway sessions. Reset counters at session start. Warn when approaching limits. Block at max unless human overrides."
+  },
+  "canon_hash": "5cc19cbd7273c4e36de085a68f101f17a1ee2bba3b11d04f396e443993094fc9",
+  "precedence": [
+    ".state/task.json",
+    "mirror/runtime/ACTIVE_CONTEXT.json",
+    "mirror/canon/POLICIES.md",
+    "mirror/canon/PRINCIPLES.md",
+    "mirror/canon/FACTS.md",
+    "other canon files",
+    "curated memory",
+    "raw intake"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "score": 0,
+  "tier": "locked",
+  "ships_verified": 0,
+  "ships_total": 0,
+  "scars": 0,
+  "recommended_mode": "PLAN",
+  "write_allowed": false,
+  "deploy_allowed": false,
+  "next_tier": "cautious (need score >= 1)"
+}

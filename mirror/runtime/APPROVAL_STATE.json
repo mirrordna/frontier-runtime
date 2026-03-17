@@ -1,0 +1,9 @@
+{
+  "approval_required_for": [
+    "deploy",
+    "networked writes",
+    "secret access",
+    "destructive file ops"
+  ],
+  "last_human_approval": null
+}

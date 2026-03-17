@@ -1,0 +1,12 @@
+{
+  "max_tool_calls_per_task": 50,
+  "max_file_edits_per_task": 20,
+  "max_failed_commands": 3,
+  "warn_at_tool_calls": 35,
+  "session_counters": {
+    "tool_calls": 0,
+    "file_edits": 0,
+    "failed_commands": 0
+  },
+  "notes": "Budget gate prevents runaway sessions. Reset counters at session start. Warn when approaching limits. Block at max unless human overrides."
+}

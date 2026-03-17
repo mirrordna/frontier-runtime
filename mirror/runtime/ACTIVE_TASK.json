@@ -1,0 +1,14 @@
+{
+  "task_id": "bootstrap-frontier-runtime",
+  "title": "Install and validate the frontier runtime starter pack",
+  "mode": "PLAN",
+  "scope": [
+    "repo runtime",
+    "hooks",
+    "agents",
+    "boot compiler"
+  ],
+  "owner": "Paul",
+  "priority": "high",
+  "updated_at": "2026-03-17T00:00:00+05:30"
+}

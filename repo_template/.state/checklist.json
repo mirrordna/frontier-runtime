@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "plan",
+      "label": "bounded plan exists",
+      "done": false
+    },
+    {
+      "id": "implement",
+      "label": "required changes made",
+      "done": false
+    },
+    {
+      "id": "verify",
+      "label": "verification passed",
+      "done": false
+    },
+    {
+      "id": "handoff",
+      "label": "handoff written",
+      "done": false
+    }
+  ]
+}

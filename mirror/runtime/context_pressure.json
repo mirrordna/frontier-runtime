@@ -1,0 +1,9 @@
+{
+  "timestamp": null,
+  "model": "default",
+  "context_limit": 200000,
+  "runtime_tokens": 0,
+  "pressure": 0,
+  "percent": 0,
+  "status": "ok"
+}

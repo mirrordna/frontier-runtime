@@ -1,0 +1,13 @@
+{
+  "mode": "PLAN",
+  "allowed_modes": ["PLAN", "EXECUTE", "SHADOW", "LOCKDOWN"],
+  "allowed_agents": ["planner", "verifier", "archivist", "shadow"],
+  "write_enabled": false,
+  "deploy_enabled": false,
+  "mode_descriptions": {
+    "PLAN": "Read-only planning. No file writes.",
+    "EXECUTE": "Full execution. Writes and deploys allowed per approval.",
+    "SHADOW": "Dry-run simulation. Full agent loop but no writes. Produces shadow report.",
+    "LOCKDOWN": "Emergency mode. Only read and logging. Preserve state snapshot."
+  }
+}
